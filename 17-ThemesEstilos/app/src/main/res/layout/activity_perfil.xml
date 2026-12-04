@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorPrimary"
+    android:orientation="vertical"
+    tools:context=".PerfilActivity">
+
+    <LinearLayout
+        style="@style/BarraSuperior"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/iconoMenu"
+            style="@style/IconoBarra"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:contentDescription="Abrir ajustes"
+            android:onClick="irAjustes"
+            android:src="@drawable/ic_menu" />
+
+        <TextView
+            android:id="@+id/tituloBarra"
+            style="@style/TituloBarra"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="App" />
+
+        <ImageView
+            android:id="@+id/iconoBuscar"
+            style="@style/IconoBarra"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:contentDescription="Buscar"
+            android:src="@drawable/ic_buscar" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/contenido"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="?android:attr/colorBackground"
+        android:orientation="vertical">
+
+        <LinearLayout
+            style="@style/Cabecera"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/fotoPerfil"
+                style="@style/IconoTarjeta"
+                android:layout_width="96dp"
+                android:layout_height="96dp"
+                android:contentDescription="Foto de perfil"
+                android:src="@drawable/ic_usuario" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp">
+
+            <TextView
+                android:id="@+id/etiquetaNombre"
+                style="@style/Etiqueta"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nombre:" />
+
+            <EditText
+                android:id="@+id/cajaNombre"
+                style="@style/CajaTexto"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Nombre del usuario"
+                android:importantForAutofill="no"
+                android:inputType="textPersonName"
+                android:minHeight="48dp" />
+
+            <TextView
+                android:id="@+id/etiquetaTelefono"
+                style="@style/Etiqueta"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Teléfono:" />
+
+            <EditText
+                android:id="@+id/cajaTelefono"
+                style="@style/CajaTexto"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="+34 XXXXXXXXX"
+                android:importantForAutofill="no"
+                android:inputType="phone"
+                android:minHeight="48dp" />
+
+            <Button
+                android:id="@+id/btnGuardar"
+                style="@style/BotonPrincipal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Guardar" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <include layout="@layout/barra_inferior" />
+</LinearLayout>

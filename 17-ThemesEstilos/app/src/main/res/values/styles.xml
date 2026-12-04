@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="BarraSuperior">
+        <item name="android:background">?attr/colorPrimary</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingStart">4dp</item>
+        <item name="android:paddingEnd">4dp</item>
+    </style>
+
+    <style name="IconoBarra">
+        <item name="android:padding">12dp</item>
+        <item name="tint">?attr/colorOnPrimary</item>
+    </style>
+
+    <style name="TituloBarra">
+        <item name="android:layout_marginStart">16dp</item>
+        <item name="android:textColor">?attr/colorOnPrimary</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Cabecera">
+        <item name="android:background">?attr/colorPrimaryContainer</item>
+        <item name="android:padding">16dp</item>
+    </style>
+
+    <style name="Titulo">
+        <item name="android:textColor">?android:attr/textColorPrimary</item>
+        <item name="android:textSize">24sp</item>
+    </style>
+
+    <style name="Subtitulo">
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:textColor">?android:attr/textColorPrimary</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Texto">
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:textColor">?android:attr/textColorSecondary</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="TituloSeccion">
+        <item name="android:layout_marginStart">16dp</item>
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="android:textColor">?android:attr/textColorPrimary</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="BotonPrincipal" parent="Widget.Material3.Button">
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="cornerRadius">6dp</item>
+    </style>
+
+    <style name="Tarjeta">
+        <item name="android:layout_marginStart">16dp</item>
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:layout_marginEnd">16dp</item>
+        <item name="android:background">?attr/colorSurface</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:padding">12dp</item>
+    </style>
+
+    <style name="IconoTarjeta">
+        <item name="tint">?attr/colorPrimary</item>
+    </style>
+
+    <style name="TituloTarjeta">
+        <item name="android:textColor">?android:attr/textColorPrimary</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="DescripcionTarjeta">
+        <item name="android:textColor">?android:attr/textColorSecondary</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <style name="Etiqueta">
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="android:textColor">?android:attr/textColorPrimary</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="CajaTexto" parent="Widget.AppCompat.EditText">
+        <item name="android:layout_marginTop">4dp</item>
+        <item name="android:background">?attr/colorSurface</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style name="BarraInferior">
+        <item name="android:background">?attr/colorSecondaryContainer</item>
+    </style>
+
+    <style name="OpcionBarraInferior">
+        <item name="android:gravity">center</item>
+        <item name="android:paddingTop">10dp</item>
+        <item name="android:paddingBottom">8dp</item>
+        <item name="android:textColor">?attr/colorOnSecondaryContainer</item>
+        <item name="android:textSize">12sp</item>
+        <item name="drawableTint">?attr/colorOnSecondaryContainer</item>
+    </style>
+
+    <style name="SeccionAjustes">
+        <item name="android:background">?attr/colorSurface</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:textColor">?android:attr/textColorPrimary</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="OpcionAjustes">
+        <item name="android:drawablePadding">16dp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:textColor">?android:attr/textColorPrimary</item>
+        <item name="android:textSize">16sp</item>
+        <item name="drawableTint">?android:attr/textColorPrimary</item>
+    </style>
+
+    <style name="OpcionCerrarSesion" parent="OpcionAjustes">
+        <item name="android:textColor">@color/rojo_claro</item>
+        <item name="drawableTint">@color/rojo_claro</item>
+    </style>
+</resources>

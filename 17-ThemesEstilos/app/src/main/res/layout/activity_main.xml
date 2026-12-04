@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorPrimary"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        style="@style/BarraSuperior"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/iconoMenu"
+            style="@style/IconoBarra"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:contentDescription="Abrir ajustes"
+            android:onClick="irAjustes"
+            android:src="@drawable/ic_menu" />
+
+        <TextView
+            android:id="@+id/tituloBarra"
+            style="@style/TituloBarra"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="App" />
+
+        <ImageView
+            android:id="@+id/iconoBuscar"
+            style="@style/IconoBarra"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:contentDescription="Buscar"
+            android:src="@drawable/ic_buscar" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/contenido"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="?android:attr/colorBackground"
+        android:orientation="vertical">
+
+        <LinearLayout
+            style="@style/Cabecera"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/titulo"
+                style="@style/Titulo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Inicio" />
+
+            <TextView
+                android:id="@+id/subtitulo"
+                style="@style/Subtitulo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="¡Bienvenido!" />
+
+            <TextView
+                android:id="@+id/textoBienvenida"
+                style="@style/Texto"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Texto de bienvenida aquí." />
+
+            <Button
+                android:id="@+id/btnPrincipal"
+                style="@style/BotonPrincipal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Botón principal" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tituloLista"
+            style="@style/TituloSeccion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Lista de elementos" />
+
+        <LinearLayout
+            style="@style/Tarjeta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <ImageView
+                style="@style/IconoTarjeta"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:contentDescription="Imagen del elemento"
+                android:src="@drawable/ic_usuario" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/TituloTarjeta"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Título" />
+
+                <TextView
+                    style="@style/DescripcionTarjeta"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Descripción breve" />
+            </LinearLayout>
+
+            <ImageView
+                style="@style/IconoTarjeta"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:contentDescription="Abrir elemento"
+                android:src="@drawable/ic_flecha" />
+        </LinearLayout>
+
+        <LinearLayout
+            style="@style/Tarjeta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <ImageView
+                style="@style/IconoTarjeta"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:contentDescription="Imagen del elemento"
+                android:src="@drawable/ic_usuario" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/TituloTarjeta"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Título" />
+
+                <TextView
+                    style="@style/DescripcionTarjeta"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Descripción breve" />
+            </LinearLayout>
+
+            <ImageView
+                style="@style/IconoTarjeta"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:contentDescription="Abrir elemento"
+                android:src="@drawable/ic_flecha" />
+        </LinearLayout>
+
+        <LinearLayout
+            style="@style/Tarjeta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <ImageView
+                style="@style/IconoTarjeta"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:contentDescription="Imagen del elemento"
+                android:src="@drawable/ic_usuario" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/TituloTarjeta"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Título" />
+
+                <TextView
+                    style="@style/DescripcionTarjeta"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Descripción breve" />
+            </LinearLayout>
+
+            <ImageView
+                style="@style/IconoTarjeta"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:contentDescription="Abrir elemento"
+                android:src="@drawable/ic_flecha" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <include layout="@layout/barra_inferior" />
+</LinearLayout>

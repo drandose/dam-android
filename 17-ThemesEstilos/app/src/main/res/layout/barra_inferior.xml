@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/barraInferior"
+    style="@style/BarraInferior"
+    android:layout_width="match_parent"
+    android:layout_height="64dp"
+    android:orientation="horizontal"
+    tools:context=".MainActivity">
+
+    <TextView
+        style="@style/OpcionBarraInferior"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:onClick="irInicio"
+        android:text="Inicio"
+        app:drawableTopCompat="@drawable/ic_inicio" />
+
+    <TextView
+        style="@style/OpcionBarraInferior"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:onClick="irFavoritos"
+        android:text="Favoritos"
+        app:drawableTopCompat="@drawable/ic_favorito" />
+
+    <TextView
+        style="@style/OpcionBarraInferior"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:onClick="irPerfil"
+        android:text="Perfil"
+        app:drawableTopCompat="@drawable/ic_perfil" />
+</LinearLayout>
