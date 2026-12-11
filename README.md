@@ -23,3 +23,4 @@ Están hechas en Java con Android Studio y con API 26 como versión mínima. Cad
 | 15 | Pasapalabra | 24/11/2026 | Rosco de preguntas con resultado en una segunda Activity |
 | 16 | PasarDatos | 24/11/2026 | Paso de datos entre Activities con putExtra (registro y login) |
 | 17 | ThemesEstilos | 04/12/2026 | Temas y estilos (un tema por Activity) |
+| 18 | QueenApp | 11/12/2026 | App sobre Queen: Intents, Spinner de navegación y Activity Result API |

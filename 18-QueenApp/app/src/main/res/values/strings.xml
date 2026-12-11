@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">QueenApp</string>
+
+    <string-array name="destinos">
+        <item>Selecciona destino…</item>
+        <item>Opciones</item>
+        <item>Historia</item>
+        <item>Grupo</item>
+        <item>Discografía</item>
+        <item>Página principal</item>
+    </string-array>
+
+    <string-array name="albumes">
+        <item>Queen</item>
+        <item>Sheer Heart Attack</item>
+        <item>A Night at the Opera</item>
+        <item>News of the World</item>
+        <item>The Game</item>
+        <item>Innuendo</item>
+    </string-array>
+
+    <string-array name="anios">
+        <item>1973</item>
+        <item>1974</item>
+        <item>1975</item>
+        <item>1977</item>
+        <item>1980</item>
+        <item>1991</item>
+    </string-array>
+
+    <string-array name="descripciones">
+        <item>Primer disco del grupo.</item>
+        <item>Incluye Killer Queen.</item>
+        <item>Incluye Bohemian Rhapsody.</item>
+        <item>Incluye We Will Rock You y We Are the Champions.</item>
+        <item>Incluye Another One Bites the Dust.</item>
+        <item>Último disco publicado en vida de Freddie Mercury.</item>
+    </string-array>
+</resources>
